@@ -59,4 +59,4 @@ My plan is to continue my career in Germany. In the meantime, I want to keep bui
 
 ## Thank you
 
-Thank you to my instructor he make it ten times easier during this bootcamp. I came to learn how to build websites, and I leave with a real project, a clearer direction, and the confidence to keep going.
+Thank you to my instructor he made it ten times easier during this bootcamp. I came to learn how to build websites, and I leave with a real project, a clearer direction, and the confidence to keep going.
